@@ -1,0 +1,229 @@
+================================================================================
+              DESCRIPCION DEL SISTEMA - LUJAN - ALMA
+================================================================================
+
+DESCRIPCION GENERAL
+--------------------------------------------------------------------------------
+
+Luján - Alma es un sitio web de comercio electrónico especializado en la venta 
+de productos ecológicos y sostenibles. El sitio está diseñado para ofrecer una 
+experiencia de compra moderna y amigable para usuarios interesados en empaques 
+y productos biodegradables, eco-friendly y 100% naturales.
+
+El sitio web presenta un catálogo diverso de productos sostenibles, incluyendo:
+- Empaques ecológicos (potes kraft, bolsas, cajas)
+- Vasos y tazas desechables biodegradables
+- Productos de caña de azúcar (bowls, bandejas)
+- Popotes (pajillas) ecológicos
+- Productos especiales como lápices plantables
+- Contenedores de residuos ecológicos
+
+TECNOLOGIAS APLICADAS
+--------------------------------------------------------------------------------
+
+FRONTEND
+
+Frameworks y Librerías:
+- Bootstrap 5.3.0: Framework CSS responsive para diseño adaptativo
+- jQuery 1.11.0: Librería JavaScript para manipulación del DOM y funcionalidades 
+  interactivas
+- Swiper.js 9: Librería para carruseles y sliders deslizantes
+- Modernizr.js: Detección de capacidades del navegador
+- Chocolat.js: Plugin de galería de imágenes estilo lightbox
+- Magnific Popup: Plugin para ventanas emergentes y modales
+- Jarallax: Plugin para efectos parallax en imágenes de fondo
+
+Estilos y Diseño:
+- CSS3: Estilos personalizados para diseño y animaciones
+- Google Fonts: Tipografías Nunito y Open Sans
+- SVG: Iconos vectoriales personalizados
+
+Lenguajes de Programación:
+- HTML5: Estructura semántica del sitio
+- JavaScript: Programación orientada a objetos y funcionalidades dinámicas
+- CSS3: Estilos y diseño responsive
+
+CARACTERISTICAS TECNICAS
+--------------------------------------------------------------------------------
+
+1. Diseño Responsive: Adaptación automática a dispositivos móviles, tablets y 
+   desktops
+
+2. Preloader: Pantalla de carga mientras el sitio se inicializa
+
+3. Offcanvas: Paneles laterales para carrito de compras y búsqueda
+
+4. Slider de Productos: Carrusel Swiper con navegación automática y manual
+
+5. Galería de Imágenes: Vista de productos con zoom y lightbox
+
+6. Selector de Cantidad: Control de cantidad de productos con botones +/-
+
+ESTRUCTURA DEL SITIO
+--------------------------------------------------------------------------------
+
+lujan - alma/
+│
+├── css/
+│   ├── ajax-loader.gif          # Animación de carga
+│   ├── normalize.css             # Reseteo de estilos CSS
+│   └── vendor.css                # Estilos de librerías externas
+│
+├── images/
+│   ├── chocolat/                 # Recursos del plugin Chocolat
+│   │   ├── close.png
+│   │   ├── fullscreen.png
+│   │   ├── loader.gif
+│   │   └── left.png, right.png
+│   │
+│   └── [archivos de imagen]     # Imágenes de productos y UI
+│       - Logo: Eco gaia logo
+│       - Productos: Potes, bolsas, vasos, cajas, etc.
+│       - Banners y fondos decorativos
+│
+├── js/
+│   ├── jquery-1.11.0.min.js      # Librería jQuery
+│   ├── modernizr.js              # Detección de capacidades
+│   ├── plugins.js                # Configuración de plugins
+│   └── script.js                 # Script principal
+│
+├── index.html                    # Página principal del sitio
+├── style.css                     # Estilos principales del template
+└── readme.txt                    # Documentación del template base
+
+SECCIONES PRINCIPALES
+--------------------------------------------------------------------------------
+
+1. HEADER (Encabezado)
+   - Logo de Eco Gaia
+   - Navegación principal
+   - Botones de búsqueda y carrito de compras
+   - Botón de cuenta de usuario
+
+2. HERO SECTION (Banner Principal)
+   - Slider Swiper con promociones destacadas
+   - Múltiples productos en banner
+   - Llamados a la acción (CTAs)
+
+3. CATEGORIAS DE PRODUCTOS
+   - Carrusel de categorías con navegación
+   - Iconos y descripciones
+   - Productos destacados
+
+4. PRODUCTOS DESTACADOS
+   - Grid responsivo de productos
+   - Imágenes, precios y botones
+   - Filtros y navegación
+
+5. CARRITO DE COMPRAS
+   - Panel lateral (Offcanvas)
+   - Lista de productos seleccionados
+   - Total y checkout
+
+6. MODALES Y VENTANAS EMERGENTES
+   - Modal de inicio de sesión
+   - Modal de búsqueda
+   - Ventanas de detalles de producto
+
+FUNCIONALIDADES IMPLEMENTADAS
+--------------------------------------------------------------------------------
+
+JavaScript (script.js):
+
+1. initPreloader(): Carga el preloader y lo oculta cuando el sitio está listo
+
+2. initSwiper(): Inicializa múltiples sliders:
+   - Slider principal del banner
+   - Carrusel de categorías
+   - Carrusel de marcas
+   - Carrusel de productos
+
+3. initProductQty(): Control de cantidad de productos con botones +/-
+
+4. initJarallax(): Inicializa efectos parallax en imágenes de fondo
+
+5. initChocolat(): Configura el lightbox para galerías de imágenes
+
+Responsive Breakpoints:
+- 0px: Móviles (1-2 columnas)
+- 768px: Tablets (3 columnas)
+- 991px: Laptops (4-5 columnas)
+- 1500px: Desktops grandes (6 columnas)
+
+DISENO Y UI/UX
+--------------------------------------------------------------------------------
+
+Paleta de Colores:
+- Info (Azul): Elementos informativos
+- Success (Verde): Productos ecológicos destacados
+- Danger (Rojo): Llamados de atención
+- Primary: Botones principales y links importantes
+
+Tipografías:
+- Nunito: Sans-serif moderna para títulos
+- Open Sans: Sans-serif legible para texto de contenido
+
+Componentes de Bootstrap:
+- Grid system responsive
+- Buttons y botones de acción
+- Offcanvas (paneles laterales)
+- Modal dialogs
+- Badges y etiquetas
+- Cards y contenedores
+- Form inputs
+- Navigation bars
+
+COMPATIBILIDAD
+--------------------------------------------------------------------------------
+
+- Navegadores: Chrome, Firefox, Safari, Edge (versiones modernas)
+- Dispositivos: Móviles, tablets, laptops, desktops
+- Resoluciones: Desde 320px hasta 1920px+
+
+OPTIMIZACION
+--------------------------------------------------------------------------------
+
+- Imágenes en formato optimizado (PNG, JPG)
+- CSS y JavaScript minificados para producción
+- Uso de CDN para librerías externas
+- SVG para iconos escalables
+- Preconnect para Google Fonts
+
+PERSONALIZACION Y CARACTERISTICAS
+--------------------------------------------------------------------------------
+
+- Logo personalizado: Eco Gaia
+- Carrusel adaptativo: Diferente cantidad de productos según tamaño de 
+  pantalla
+- Selector de idioma: Preparado para español
+- Moneda: Guaraníes (GS)
+- Tema ecológico: Enfoque en sostenibilidad y productos naturales
+
+NOTAS DE DESARROLLO
+--------------------------------------------------------------------------------
+
+Este sitio web está basado en el template "FoodMart" de TemplatesJungle.com, 
+adaptado para la venta de productos ecológicos.
+
+El template original fue diseñado para tiendas de comida orgánica y fue 
+modificado para mostrar productos ecológicos y empaques sostenibles.
+
+Licencia:
+- Libre para uso personal y comercial
+- Requiere mantener crédito a TemplatesJungle.com
+- Modificable según necesidades del proyecto
+
+CONCLUSION
+--------------------------------------------------------------------------------
+
+Luján - Alma es una solución de comercio electrónico completa y moderna que 
+permite a la empresa Eco Gaia presentar y vender sus productos ecológicos de 
+manera profesional. Con un diseño responsive, múltiples funcionalidades 
+interactivas y una experiencia de usuario optimizada, el sitio ofrece una 
+plataforma efectiva para el comercio de productos sostenibles.
+
+================================================================================
+FIN DEL DOCUMENTO
+================================================================================
+
+
